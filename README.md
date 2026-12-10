@@ -47,3 +47,10 @@ Supported mods:
 - RN Soyuz
 - Bluedog Design Bureau (partial)
 - Tokamak Industries
+- Fuji
+- PLANA
+- Near Future Spacecraft
+- Planetside Exploration Technologies
+- MK-33
+- Tundra Exploration
+- Knes
