@@ -54,3 +54,4 @@ Supported mods:
 - MK-33
 - Tundra Exploration
 - Knes
+- Artemis Construction Kit
