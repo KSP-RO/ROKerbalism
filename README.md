@@ -45,5 +45,5 @@ Supported mods:
 - SXT
 - CxAerospace
 - RN Soyuz
-- Bluedog Design Bureau (partial)
+- Bluedog Design Bureau
 - Tokamak Industries
