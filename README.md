@@ -46,4 +46,13 @@ Supported mods:
 - CxAerospace
 - RN Soyuz
 - Bluedog Design Bureau
+- APUS
 - Tokamak Industries
+- Fuji
+- PLANA
+- Near Future Spacecraft
+- Planetside Exploration Technologies
+- MK-33
+- Tundra Exploration
+- Knes
+- Artemis Construction Kit
